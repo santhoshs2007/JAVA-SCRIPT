@@ -1,0 +1,54 @@
+.parent{
+    background-color: rgb(255, 242, 224);
+    width: 400px;
+    height: 600px;
+    border-radius: 100px;
+    margin-left: 500px;
+    margin-top: 125px;
+    
+}
+.photo{
+    background-color: rgb(255, 255, 255);
+    width: 200px;
+    height: 200px;
+    position: relative;
+    left: 100px;
+    bottom: 50px;
+    border-style:dotted ;
+    border-radius: 100px;
+    
+}
+.photo img{
+    width: 180px;
+    height: 180px;
+    border-radius: 100px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.boxes{
+    display: flex;
+    gap: 10px;
+    position: relative;
+    left: 125px;
+    
+}
+.box1{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(114, 112, 107);
+}
+.box2{
+      height: 30px;
+    width: 30px;
+    background-color: rgb(84, 82, 78);
+}
+.box3{
+      height: 30px;
+    width: 30px;
+    background-color: rgb(59, 57, 56);
+}
+.box4{
+      height: 30px;
+    width: 30px;
+    background-color: rgb(39, 37, 37);
+}
